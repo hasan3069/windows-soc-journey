@@ -1,0 +1,22 @@
+# Glossary (easy words)
+
+- **SOC:** Security Operations Center. The team that watches for attacks.
+- **Process:** a running program.
+- **PID:** Process ID. A number for each running process.
+- **Parent process:** the process that started another process.
+- **Service:** a program that runs in the background.
+- **Registry:** Windows database of settings.
+- **NTFS:** the main Windows file system with permissions.
+- **ADS:** Alternate Data Stream. Hidden data attached to a file.
+- **UAC:** asks permission before admin-level changes.
+- **SID:** unique ID for a user or group.
+- **DLL:** a shared code file used by programs.
+- **Event log:** Windows record of what happened on the system.
+- **Sysmon:** free Microsoft tool that logs detailed activity.
+- **Persistence:** how an attacker stays on a system after reboot.
+- **Lateral movement:** attacker moving from one computer to another.
+- **Active Directory (AD):** central system for users and computers in a company.
+- **Domain controller (DC):** the server that runs Active Directory.
+- **Kerberos / NTLM:** ways Windows checks your login in a domain.
+- **MITRE ATT&CK:** a public list of attacker techniques.
+- **IOC:** Indicator of Compromise. A clue that shows an attack.
