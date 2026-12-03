@@ -183,4 +183,6 @@ It hosts services, so ending it can crash those services (network, audio, update
 - Forgetting that csrss, wininit, and winlogon show no parent (that is normal).
 - Forgetting explorer.exe lives in C:\Windows, not System32.
 
+<img width="1920" height="1080" alt="Screenshot (100)" src="https://github.com/user-attachments/assets/9d07af47-87d2-4644-91ea-d05d73c2b8d0" />
+
 
