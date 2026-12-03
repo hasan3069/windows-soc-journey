@@ -8,7 +8,7 @@ All resources used are free.
 | Day | Topic | Status |
 |-----|-------|--------|
 | 1 | Windows Fundamentals 1 | Done |
-| 2 | Registry, services, tools | |
+| 2 | Registry, services, tools | Done |
 | 3 | Core Windows processes | |
 | 4 | Spot the fake process | |
 | 5 | Event logs introduction | |

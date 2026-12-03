@@ -13,6 +13,13 @@
 | `lusrmgr.msc` | Local Users and Groups |
 | `compmgmt.msc` | Computer Management |
 | `control` | Control Panel |
+| `msinfo32` | System Information |
+| `resmon` | Resource Monitor |
+| `taskschd.msc` | Task Scheduler |
+| `devmgmt.msc` | Device Manager |
+| `diskmgmt.msc` | Disk Management |
+| `fsmgmt.msc` | Shared Folders |
+| `perfmon` | Performance Monitor |
 
 ## Command line
 | Command | Use |
