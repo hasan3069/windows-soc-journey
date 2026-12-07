@@ -120,5 +120,4 @@ Inside the random key there are two large `REG_SZ` string values:
 ## Connection to Day 2
 Day 2: root keys (HKCR, HKCU, HKLM, HKU, HKCC) and Run keys. Day 4: the hive files behind those root keys and what they can prove.
 
-## My own notes (write here)
-- 
+
